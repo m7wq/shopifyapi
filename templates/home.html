@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    {% if shop %}
+    <title>{{ shop }}'s Preview</title>
+    {% endif %}
+</head>
+<body>
+    {% if shop %}
+    <form method="get" action="/show-products">
+        <input name="shop" value="{{ shop }}" readonly type="hidden">
+        <button type="submit">Show Products</button>
+    </form>
+    {% endif %}
+</body>
+</html>
